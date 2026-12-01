@@ -249,3 +249,5 @@ job search platforms,EXACT,Candidate Traffic - Exclude,SEA_Polymer-Search,Catego
 job search platforms,EXACT,account-level negative keywords list,SEA_Polymer-Search,Category,best hiring websites,EXACT,2026-12-01
 job boards online,EXACT,Candidate Traffic - Exclude,SEA_Polymer-Search,Category,job posting websites,EXACT,2026-12-01
 job boards online,EXACT,account-level negative keywords list,SEA_Polymer-Search,Category,job posting websites,EXACT,2026-12-01
+job listing websites,EXACT,Candidate Traffic - Exclude,SEA_Polymer-Search,Category,job posting websites,EXACT,2026-12-01
+job listing websites,EXACT,account-level negative keywords list,SEA_Polymer-Search,Category,job posting websites,EXACT,2026-12-01
